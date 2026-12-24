@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVADKongJr's icon: two jungle vines hanging from a girder, leaves along them, a bunch of yellow bananas
+       hanging from the left vine and a red fruit falling beside the right one, a gold key at the top, on a
+       night-jungle tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing
+       it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a3a4a"/>
+      <stop offset="1" stop-color="#0a5a32"/>
+    </linearGradient>
+    <radialGradient id="fruit" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ff8a7a"/>
+      <stop offset="1" stop-color="#b01020"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <g clip-path="url(#tile)">
+    <!-- the girder -->
+    <rect x="0" y="34" width="256" height="20" fill="#d84a2a" stroke="#3a0a04" stroke-width="4"/>
+    <path d="M10 36 L30 52 L50 36 L70 52 L90 36 L110 52 L130 36 L150 52 L170 36 L190 52 L210 36 L230 52 L250 36" fill="none" stroke="#3a0a04" stroke-width="3"/>
+    <!-- jungle floor -->
+    <path d="M0 236 Q40 214 80 232 Q128 212 176 232 Q216 216 256 232 V256 H0 Z" fill="#1e8a3a"/>
+  </g>
+  <!-- the vines -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M76 54 Q66 110 80 150 Q92 190 78 236" stroke="#0e3a12" stroke-width="14"/>
+    <path d="M76 54 Q66 110 80 150 Q92 190 78 236" stroke="#58c040" stroke-width="8"/>
+    <path d="M178 54 Q190 104 176 150 Q164 196 180 236" stroke="#0e3a12" stroke-width="14"/>
+    <path d="M178 54 Q190 104 176 150 Q164 196 180 236" stroke="#58c040" stroke-width="8"/>
+  </g>
+  <g fill="#7ad850" stroke="#0e3a12" stroke-width="4" stroke-linejoin="round">
+    <path d="M70 92 Q46 82 40 98 Q56 106 70 92 Z"/>
+    <path d="M84 176 Q106 164 114 180 Q98 190 84 176 Z"/>
+    <path d="M184 90 Q208 80 214 96 Q198 104 184 90 Z"/>
+    <path d="M172 180 Q148 170 142 186 Q158 194 172 180 Z"/>
+  </g>
+  <!-- the bananas -->
+  <g fill="#ffd830" stroke="#4a3006" stroke-width="4" stroke-linejoin="round">
+    <path d="M78 120 Q52 132 54 166 Q60 172 64 166 Q64 140 84 128 Z"/>
+    <path d="M82 120 Q110 130 112 166 Q106 172 102 166 Q98 140 78 128 Z"/>
+    <path d="M78 122 Q70 146 80 174 Q88 176 88 170 Q84 146 86 124 Z"/>
+  </g>
+  <rect x="74" y="110" width="14" height="14" rx="3" fill="#6a4a10" stroke="#4a3006" stroke-width="3"/>
+  <!-- the falling fruit -->
+  <path d="M136 108 V96 M128 120 V110 M144 120 V110" stroke="#f4f0d0" stroke-width="4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <circle cx="136" cy="140" r="20" fill="url(#fruit)" stroke="#3a0408" stroke-width="5"/>
+  <path d="M136 122 Q140 112 148 110" fill="none" stroke="#4a3006" stroke-width="4" stroke-linecap="round"/>
+  <!-- the key -->
+  <g stroke="#3a2006" stroke-width="4" stroke-linejoin="round" fill="#ffd040">
+    <circle cx="116" cy="24" r="12"/>
+    <path d="M128 20 H160 V28 H154 V34 H146 V28 H128 Z"/>
+  </g>
+  <circle cx="116" cy="24" r="4" fill="#1a3a4a"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#9ae070" stroke-opacity="0.5" stroke-width="5"/>
+</svg>
